@@ -15,6 +15,20 @@
 
 <p align="center"><img src="assets/pink-divider.svg" alt="" width="100%" /></p>
 
+
+## My interactive curiosity corner
+
+<p align="center">
+  <a href="https://kamilaisn23.github.io/kamilaisn23/"><img src="assets/portfolio-preview.png" alt="Preview of Kamila's pink portfolio with a draggable 3D bunny card, curiosity cards, and contribution garden" width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://kamilaisn23.github.io/kamilaisn23/"><strong>Visit my interactive portfolio</strong></a><br />
+  A draggable 3D curiosity-club card, magnetic interactions, split-flap words, and a little pink FluxLines magic.
+</p>
+
+<sub>The interactive effects live on the portfolio website. This GitHub profile keeps an accessible image preview and links.</sub>
+
 ## 🌸 A little about me
 
 Hi, I'm **Kamila Isnaini**! Welcome to my little corner of GitHub.
