@@ -16,18 +16,41 @@
 <p align="center"><img src="assets/pink-divider.svg" alt="" width="100%" /></p>
 
 
-## My interactive curiosity corner
+## My pink photo corner
 
 <p align="center">
-  <a href="https://kamilaisn23.github.io/kamilaisn23/"><img src="assets/portfolio-preview.png" alt="Preview of Kamila's pink portfolio with a draggable 3D bunny card, curiosity cards, and contribution garden" width="100%" /></a>
+  <a href="https://kamilaisn23.github.io/kamilaisn23/"><img src="assets/kamila-photo.png" alt="Kamila Isnaini wearing a pink hijab" width="150" /></a>
 </p>
+
+<p align="center"><strong>Kamila Isnaini</strong><br /><sub>Curious mind. Creative heart. A little pink, always.</sub></p>
+
+<details open>
+<summary><strong>Open my animated pink photo card</strong></summary>
 
 <p align="center">
-  <a href="https://kamilaisn23.github.io/kamilaisn23/"><strong>Visit my interactive portfolio</strong></a><br />
-  A draggable 3D curiosity-club card, magnetic interactions, split-flap words, and a little pink FluxLines magic.
+  <a href="https://kamilaisn23.github.io/kamilaisn23/">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio-preview.png" />
+      <img src="assets/pink-photo-card.gif" alt="Animated preview of my real photo on a pink 3D lanyard card. Click to open the draggable version." width="100%" />
+    </picture>
+  </a>
 </p>
 
-<sub>The interactive effects live on the portfolio website. This GitHub profile keeps an accessible image preview and links.</sub>
+<p align="center"><a href="https://kamilaisn23.github.io/kamilaisn23/"><strong>Grab my 3D photo card in the live playground</strong></a><br /><sub>The preview animates here; dragging and mouse effects work on the portfolio.</sub></p>
+
+</details>
+
+<details>
+<summary><strong>Choose a little interaction to explore</strong></summary>
+
+- [My pink 3D photo card](https://kamilaisn23.github.io/kamilaisn23/#home) ? grab, drag, release, or give it a little nudge.
+- [My magnetic curiosity cards](https://kamilaisn23.github.io/kamilaisn23/#explore) ? hover, press, and follow a learning spark.
+- [My split-flap board](https://kamilaisn23.github.io/kamilaisn23/#home) ? little words for the things I am curious about.
+- [My bunny contribution garden](https://kamilaisn23.github.io/kamilaisn23/#garden) ? little hops across a year of contributions.
+
+<sub>There is a pause button on the portfolio, and reduced-motion preferences are supported.</sub>
+
+</details>
 
 ## 🌸 A little about me
 

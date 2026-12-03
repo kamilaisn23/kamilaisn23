@@ -8,7 +8,7 @@ GitHub Pages must be enabled with **GitHub Actions** as its source in the reposi
 
 The contribution-garden workflow and its original profile assets remain in place. The site's calendar is a snapshot from the last portfolio build, with a link to GitHub's live contributions. Run the portfolio workflow manually to refresh the website snapshot.
 
-The badge is an original Three.js implementation with a procedural bunny texture, a draggable card, and a spring return. The visual reference is [fattahmaulana/3D_CARD](https://github.com/fattahmaulana/3D_CARD). No source code, model, photograph, or texture from that repository is distributed here.
+The badge is an original Three.js implementation with a pink frame featuring the owner's GitHub profile photo, a draggable card, and a spring return. The visual reference is [fattahmaulana/3D_CARD](https://github.com/fattahmaulana/3D_CARD). No source code, model, photograph, or texture from that reference repository is distributed here.
 
 FluxLines is adapted from [React Bits](https://reactbits.dev/backgrounds/flux-lines); its source notice and MIT + Commons Clause license are retained in `portfolio/flux.js` and `assets/flux-lines.LICENSE.txt`. The font is Inter, licensed under the SIL Open Font License; see `assets/portfolio-inter.LICENSE.txt`.
 

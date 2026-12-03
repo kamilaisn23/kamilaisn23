@@ -3,7 +3,9 @@ import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.j
 
 // Original, procedural lanyard card. Visual reference: fattahmaulana/3D_CARD.
 // No third-party card models, photographs, textures, or source code are used.
-export function mountBadge(host,isPaused){
+export async function mountBadge(host,isPaused){
+ const portrait=new Image();portrait.src=new URL('/kamila-photo.png',import.meta.url).href;
+ await portrait.decode();
  const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'low-power'});
  renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setClearColor(0,0);renderer.outputColorSpace=THREE.SRGBColorSpace;host.append(renderer.domElement);
  renderer.domElement.setAttribute('aria-hidden','true');
@@ -14,10 +16,10 @@ export function mountBadge(host,isPaused){
  ctx.fillStyle='#fff8fc';ctx.fillRect(0,0,700,1000);ctx.fillStyle='#ca7099';ctx.fillRect(0,0,700,190);
  ctx.fillStyle='#fff8fc';ctx.font='500 27px Arial';ctx.fillText('THE CURIOSITY CLUB',48,74);ctx.font='bold 65px Georgia';ctx.fillText('a little curious.',45,147);
  ctx.fillStyle='#553147';ctx.font='bold 68px Georgia';ctx.fillText('Kamila',48,295);ctx.fillText('Isnaini',48,370);ctx.font='24px Arial';ctx.fillStyle='#9b5c7b';ctx.fillText('CODE  /  DESIGN  /  DISCOVERY',48,430);
- // A bunny drawn specifically for this card.
- ctx.save();ctx.translate(350,655);ctx.fillStyle='#f2dce6';ctx.beginPath();ctx.ellipse(0,35,245,190,0,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fffcfe';ctx.strokeStyle='#a75d7d';ctx.lineWidth=4;
- for(const [x,r] of [[-60,-.16],[60,.16]]){ctx.beginPath();ctx.ellipse(x,-75,35,120,r,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.fillStyle='#edb7cf';ctx.beginPath();ctx.ellipse(x,-80,15,78,r,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fffcfe'}
- ctx.beginPath();ctx.ellipse(0,65,140,108,0,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.fillStyle='#77435c';for(const x of [-42,42]){ctx.beginPath();ctx.arc(x,53,8,0,Math.PI*2);ctx.fill()};ctx.strokeStyle='#77435c';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(-12,86);ctx.quadraticCurveTo(0,105,12,86);ctx.stroke();ctx.fillStyle='#edb1c9';for(const x of [-80,80]){ctx.beginPath();ctx.ellipse(x,80,22,12,0,0,Math.PI*2);ctx.fill()};ctx.restore();
+ // The owner's GitHub profile photo, framed in pink without altering the portrait.
+ ctx.save();ctx.beginPath();ctx.roundRect(85,470,530,395,32);ctx.clip();
+ const crop=Math.min(portrait.naturalWidth,portrait.naturalHeight);
+ ctx.drawImage(portrait,(portrait.naturalWidth-crop)/2,(portrait.naturalHeight-crop)/2,crop,crop,85,470,530,530);ctx.restore();
  ctx.fillStyle='#a36381';ctx.font='24px Arial';ctx.fillText('TULUNGAGUNG, INDONESIA',48,935);ctx.font='18px Arial';ctx.fillText('Little steps. Big dreams.',48,969);
  const texture=new THREE.CanvasTexture(canvas);texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=4;
  const body=new THREE.Mesh(new RoundedBoxGeometry(2.45,3.5,.1,4,.13),new THREE.MeshPhysicalMaterial({color:'#d982aa',roughness:.4,metalness:.12,clearcoat:1}));card.add(body);

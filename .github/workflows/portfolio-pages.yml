@@ -9,6 +9,7 @@ on:
       - 'package-lock.json'
       - 'assets/portfolio-*'
       - 'assets/bunny-favicon.svg'
+      - 'assets/kamila-photo.png'
       - '.github/workflows/portfolio-pages.yml'
   workflow_dispatch:
 
