@@ -62,7 +62,7 @@ The card above is an animated preview. Dragging and hover effects run on the por
 ## Contributions
 
 <p align="center">
-  <a href="https://github.com/kamilaisn23#js-contribution-activity-description"><img src="assets/bunny-contributions.gif?v=29e8a1a03f57" alt="Kamila's contribution calendar for the last twelve months" width="100%" /></a>
+  <a href="https://github.com/kamilaisn23#js-contribution-activity-description"><img src="assets/bunny-contributions.gif?v=4d3980c0e972" alt="Kamila's contribution calendar for the last twelve months" width="100%" /></a>
 </p>
 
 <details>
