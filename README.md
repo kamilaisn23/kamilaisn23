@@ -62,7 +62,7 @@ The card above is an animated preview. Dragging and hover effects run on the por
 ## Contributions
 
 <p align="center">
-  <a href="https://github.com/kamilaisn23#js-contribution-activity-description"><img src="assets/bunny-contributions.gif?v=84b2ca64822a" alt="Kamila's contribution calendar for the last twelve months" width="100%" /></a>
+  <a href="https://github.com/kamilaisn23#js-contribution-activity-description"><img src="assets/bunny-contributions.gif?v=a525cf332392" alt="Kamila's contribution calendar for the last twelve months" width="100%" /></a>
 </p>
 
 <details>
@@ -71,9 +71,18 @@ The card above is an animated preview. Dragging and hover effects run on the por
 <!-- bunny-years-start -->
 
 <details>
+<summary><strong>🎀 2027 · click to view</strong></summary>
+
+<p align="center"><img src="assets/bunny-contributions-2027.gif?v=8677508c85fd" alt="Pink bunny contribution calendar for 2027" width="100%" /></p>
+
+<p align="center"><a href="https://github.com/kamilaisn23?tab=overview&amp;from=2027-01-01&amp;to=2027-12-31">View 2027 on GitHub</a></p>
+
+</details>
+
+<details>
 <summary><strong>🎀 2026 · click to view</strong></summary>
 
-<p align="center"><img src="assets/bunny-contributions-2026.gif?v=4c4e3fd0bbea" alt="Pink bunny contribution calendar for 2026" width="100%" /></p>
+<p align="center"><img src="assets/bunny-contributions-2026.gif?v=c0dba5826f73" alt="Pink bunny contribution calendar for 2026" width="100%" /></p>
 
 <p align="center"><a href="https://github.com/kamilaisn23?tab=overview&amp;from=2026-01-01&amp;to=2026-12-31">View 2026 on GitHub</a></p>
 
